@@ -33,7 +33,7 @@ Reads both progress files and recommends which language to practice based on the
 ```
 languages/
 ├── .claude/
-│   ├── CLAUDE.md                   # shared Rosetta Stone + SRS methodology
+│   ├── AGENTS.md                   # shared Rosetta Stone + SRS methodology
 │   └── agents/
 │       ├── orchestrator.md         # routes sessions, reads both progress files
 │       ├── es-trainer.md           # Spanish immersion agent (opus)
